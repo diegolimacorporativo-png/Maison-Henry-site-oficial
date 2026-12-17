@@ -4,23 +4,23 @@
   "rewrites": [
     {
       "source": "/admin",
-      "destination": "/admin.html"
+      "destination": "/admin"
     },
     {
       "source": "/admin/midia",
-      "destination": "/media.html"
+      "destination": "/media"
     },
     {
       "source": "/conta",
-      "destination": "/account.html"
+      "destination": "/account"
     },
     {
       "source": "/carrinho",
-      "destination": "/cart.html"
+      "destination": "/cart"
     },
     {
       "source": "/produto",
-      "destination": "/product.html"
+      "destination": "/product"
     }
   ],
   "headers": [
