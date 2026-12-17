@@ -1,28 +1,6 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [
-    {
-      "source": "/admin",
-      "destination": "/admin"
-    },
-    {
-      "source": "/admin/midia",
-      "destination": "/media"
-    },
-    {
-      "source": "/conta",
-      "destination": "/account"
-    },
-    {
-      "source": "/carrinho",
-      "destination": "/cart"
-    },
-    {
-      "source": "/produto",
-      "destination": "/product"
-    }
-  ],
   "headers": [
     {
       "source": "/assets/(.*)",
@@ -49,6 +27,28 @@
           "value": "SAMEORIGIN"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/admin/midia",
+      "destination": "/media",
+      "permanent": false
+    },
+    {
+      "source": "/account",
+      "destination": "/conta",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/carrinho",
+      "permanent": true
+    },
+    {
+      "source": "/product",
+      "destination": "/produto",
+      "permanent": true
     }
   ]
 }

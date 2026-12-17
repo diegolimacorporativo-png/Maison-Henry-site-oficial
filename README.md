@@ -25,4 +25,4 @@ A cada push no `main`, a Vercel publica sozinha. O banco de dados e o login usam
    - Redirect URLs: `https://maison-henry-oficial.vercel.app/**`
 
 ## Rotas (`vercel.json`)
-URLs sem `.html` (`/perfumes`, `/velas`, `/checkout`, `/privacidade`...), mais `/conta`, `/carrinho`, `/produto`, `/admin` e `/admin/midia`. Endereços que não existem mostram o `404.html`.
+URLs sem `.html` (`/perfumes`, `/velas`, `/checkout`, `/privacidade`...), mais `/conta`, `/carrinho`, `/produto` (arquivos com esses nomes), `/admin` e `/admin/midia`. Endereços que não existem mostram o `404.html`.
