@@ -5,4 +5,4 @@ Disallow: /conta
 Disallow: /carrinho
 Disallow: /checkout
 
-Sitemap: https://maison-henry-dior.netlify.app/sitemap.xml
+Sitemap: https://maison-henry-oficial.vercel.app/sitemap.xml
