@@ -1,7 +1,11 @@
+# Páginas da loja
 /admin /admin.html 200
 /admin/midia /media.html 200
 /conta /account.html 200
 /carrinho /cart.html 200
 /checkout /checkout.html 200
 /produto /product.html 200
-/* /index.html 200
+/privacidade /privacidade.html 200
+/trocas /trocas.html 200
+# As demais páginas (/perfumes, /velas...) a Netlify já abre sem o .html.
+# Endereços que não existem mostram o 404.html.

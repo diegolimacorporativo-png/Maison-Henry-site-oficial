@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /conta
+Disallow: /carrinho
+Disallow: /checkout
+
+Sitemap: https://maison-henry-dior.netlify.app/sitemap.xml
